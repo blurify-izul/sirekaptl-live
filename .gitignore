@@ -1,0 +1,22 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+/*.zip
+/* - Copy.*
+.DS_Store
+/public/_info.php
+**/upload_file/
+*_bak*.php
+*_bbak*.php
+.env.*
+!.env.example

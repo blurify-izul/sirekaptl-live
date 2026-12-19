@@ -1,0 +1,89 @@
+:root{
+    --primary-color: #2c3d4d;
+    --secondary-color: #F7D914;
+    --another-color:#ededed;
+    --soft-color:#7e9d8452;
+}
+.actives 
+{
+    background-color: #fff !important;
+    border-top: solid 3px var(--primary-color) !important;
+    border-left: solid 1px #eceff5 !important;
+    border-right: solid 1px #eceff5 !important;
+    margin-right: 4px !important;
+    color: var(--primary-color) !important;
+    font-weight: 600;    
+}
+.btn-outline-feature {
+    color: var(--primary-color);    
+    border-color: #eee !important;
+    background-color: #FFF !important;
+}
+.btn-outline-feature:hover {
+    color: var(--primary-color) !important;
+    border-color: #eee !important;
+    background-color: #FFF !important;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current, .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    color: var(--primary-color) !important;
+    border: unset !important;
+    background: #fff !important;
+}
+.btn-primary, .btn-primary:hover {
+    color: #fff;
+    background-color: var(--primary-color) !important;
+    border-color: unset !important;
+}
+.leftbar-tab-menu .main-icon-menu .main-icon-menu-body .menu-icon {
+    color: var(--primary-color);
+    font-size: 18px;
+}
+
+.bootbox-accept{    
+    background-color: var(--primary-color) !important;
+    color: #fff;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+.auth-bg {
+    background-color: var(--primary-color) !important;
+    border-radius: 0px 10px 10px 0px !important;
+    background-size: cover;
+}
+.icon-login {
+    color: var(--primary-color);
+    background-color: #ccdae7 !important;
+    border: solid 1px #ccc !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+.leftbar-tab-menu .main-menu-inner .menu-body .nav-item .nav-link.active, .leftbar-tab-menu .main-menu-inner .menu-body .nav-item .nav-link.active i {
+    color: var(--primary-color) !important;
+    font-weight: 600 !important;
+}
+.footer {
+    color: var(--primary-color) !important;
+}
+.text-themes{
+    color: var(--primary-color) !important;
+}
+.alert.custom-alert.custom-alert-primary:after {
+    background-color: var(--primary-color) !important;
+}
+.input-group-text {
+    background-color: var(--another-color) !important;
+}
+.leftbar-tab-menu .main-icon-menu .main-icon-menu-body .nav.nav-tabs .nav-link.active, .leftbar-tab-menu .main-icon-menu .main-icon-menu-body .nav.nav-tabs .nav-link:hover {
+    background-color: var(--soft-color) !important;
+}
+.form-control:disabled, .form-control[readonly] {
+    background-color: #ededed !important;
+}
+
+.ts-dropdown .option.active {
+    background-color: var(--another-color) !important;
+}
+

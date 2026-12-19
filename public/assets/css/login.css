@@ -1,0 +1,268 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(/assets/fonts/inter/Inter-Variable.ttf) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url(/assets/fonts/inter/Inter-Variable.ttf) format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+:root {
+    --bs-body-font-family: 'Inter', sans-serif;
+}
+body{
+    font-family: 'Inter', sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    font-size: .775rem !important;
+    letter-spacing: normal !important;
+    font-weight: 400;
+    
+}
+.auth-login{
+    border-radius: 10px 0px 0px 10px !important;
+    border: 1px solid rgba(0, 0, 0, .2) !important;
+    padding-left: 0px !important;
+}
+.auth-login form{
+    padding: 10px !important;
+}
+
+.bg-login{
+    background: url("https://ekeuangan.pu.go.id/sirekap/assets/images/bg-login.jpg")
+}
+.input-login
+{
+    border: solid 1px #ccc;
+}
+
+
+.pad-left-0
+{
+    padding-left: 0px !important;
+}
+.pad-right-0
+{
+    padding-right: 0px !important;
+}
+.bg-people{
+    background-size: cover;
+}
+body {
+    background-color: #f5f5f5 !important;
+}
+.btn-primary {
+    color: #fff;
+    background-color: #0080ff !important;
+    border-color: unset !important
+}
+.alert {
+    padding: 10px !important;
+    margin-bottom: 0px !important;
+    background-color: #ccc !important;
+    color: #f01d27 !important;
+}
+    /* Membuat caption tidak menumpuk di atas gambar */
+.carousel-item {
+    text-align: center;
+    padding-bottom: 38px; /* Ruang untuk teks di bawah */
+}
+
+.carousel-item img {
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto; /* Biar responsif, tidak dipaksa 300px */
+    max-height: 400px; /* Batasi tinggi maksimal */
+}
+
+.carousel-caption {
+    position: relative !important; /* Mengubah dari absolute ke relative */
+    right: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    padding-top: 12px;
+    color: #fff !important; /* Warna teks gelap agar terbaca di bg terang */
+    text-align: center;
+    padding-bottom: 0px !important;
+    margin-bottom: 2px !important;
+}
+
+/* Mengatur warna panah agar terlihat (karena defaultnya putih) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    border-radius: 50%;
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 5%; /* Mengecilkan area klik agar tidak menutupi gambar */
+}
+p{
+    margin-bottom: unset !important;
+}
+h5{
+    margin-bottom: 5px !important;
+}
+#carouselExampleCaptions{
+    margin-top: 15px
+}
+
+#carouselExampleCaptions {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.iziModal-overlay{
+    z-index: 1700 !important;
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+.iziModal{    
+    z-index: 1710 !important;
+}
+.iziModal .iziModal-header.iziModal-noSubtitle {
+    padding: 3px 5px 6px 3px !important;
+}
+
+.iziModal .iziModal-header.iziModal-noSubtitle .iziModal-header-title {
+    font-size: 12px !important;
+    margin-left: 6px !important;
+    color: #333;
+}
+.iziModal .iziModal-header {
+    box-shadow: unset !important;
+    border-bottom: solid 1px #ccc !important;
+}
+.iziModal .iziModal-header.iziModal-noSubtitle .iziModal-header-title {
+    font-size: 12px !important;
+    margin-left: 6px !important;
+    color: #333;
+}
+.iziModal .iziModal-header.iziModal-noSubtitle {
+    padding: 3px 5px 6px 3px !important;
+}
+.iziModal .iziModal-header.iziModal-noSubtitle .iziModal-header-title {
+    font-size: 12px !important;
+    margin-left: 6px !important;
+    color: #333;
+}
+.iziModal .iziModal-header.iziModal-noSubtitle .iziModal-button {
+    width: 23px !important;
+}
+.iziModal .iziModal-button-fullscreen {
+    background: none !important;
+    position: relative;
+    font-size: 0; /* hide old text/icon */
+}
+
+.iziModal .iziModal-button-fullscreen::before {
+    content: "\eb2c"; /* fullscreen icon */
+    font-family: "tabler-icons" !important; /* atau "Font Awesome 6 Free" */
+    font-size: 18px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000 !important;
+    opacity: 1 !important;
+}
+
+.iziModal .iziModal-button-close {
+    background: none !important;
+    position: relative;
+    font-size: 0; /* hide old text/icon */
+}
+
+.iziModal .iziModal-button-close::before {
+    content: "\eb55"; /* fullscreen icon */
+    font-family: "tabler-icons" !important; /* atau "Font Awesome 6 Free" */
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #000 !important;
+    opacity: 1 !important;
+    
+}
+
+
+
+/* ==========================================
+   PTSP LOGIN HERO
+========================================== */
+
+.bg-login {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Content wrapper */
+
+.ptsp-hero-content {
+    position: absolute; 
+    font-family: 'Inter', sans-serif !important;
+    top: 50%;
+    left: 4%;
+    transform: translateY(-50%);
+    width: 72%;
+    max-width: 620px;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+/* Small label */
+
+.ptsp-label {
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 14px;
+
+    opacity: 0.85;
+    font-family: 'Inter', sans-serif !important;
+}
+
+
+/* Main title */
+
+.ptsp-title {
+    margin: 0 0 8px 0;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Subtitle */
+
+.ptsp-subtitle {
+    margin: 0 0 0 0;
+
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 500;
+
+    font-family: 'Inter', sans-serif !important;
+    color: #ffffff;
+}
+
+
+/* Description */
+
+.ptsp-description {
+    margin: 0;
+    max-width: 560px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif !important;
+    color: #ffffff;
+}

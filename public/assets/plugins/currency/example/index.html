@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Simple Money Format Plugin Example</title>
+    <link href="https://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootswatch/3.3.7/darkly/bootstrap.min.css" rel="stylesheet" type="text/css">
+<style>
+.container { margin:150px auto; max-width:400px;}
+h2 { margin:30px auto;}
+</style>
+</head>
+<body>
+<div id="jquery-script-menu">
+<div class="jquery-script-center">
+<ul>
+<li><a href="//www.jqueryscript.net/other/Auto-Format-Currency-With-jQuery/">Download This Plugin</a></li>
+<li><a href="//www.jqueryscript.net/">Back To jQueryScript.Net</a></li>
+</ul>
+<div class="jquery-script-clear"></div>
+</div>
+</div>
+	<div class="container">
+    <h1>Simple Money Format Plugin Example</h1>
+		<section>
+			<h2>With Span</h2>
+			<span class="money well">10000</span>
+		</section>
+		<section>
+			<h2>With Input</h2>
+			<input type="text" class="money form-control" value="200000">
+		</section>
+	</div>
+	<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+	<script type="text/javascript" src="../simple.money.format.js"></script>
+	<script type="text/javascript">
+		
+		$('.money').moneyFormat("id-ID", 2);
+		//$('.money').simpleMoneyFormat("id-ID", 2);
+	</script>
+</body>
+</html>
